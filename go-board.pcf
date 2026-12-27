@@ -1,0 +1,94 @@
+# -----------------------------------------------------------------------------
+#- Go board constraint file (.pcf)
+#- By Juan Gonzalez (Obijuan)
+#- April - 2016
+#- GPL license
+#- Data obtained from the go-board official constraint file:
+#-   https://www.nandland.com/goboard/Go_Board_Constraints.pcf
+#-
+# -----------------------------------------------------------------------------
+# --  Board info: https://www.nandland.com/goboard/introduction.html
+# --  Pinout: https://www.nandland.com/goboard/images/Go_Board_V1.pdf
+
+# ------------ User Leds ------------------------------------------------------
+set_io -nowarn LED[3]  56
+set_io -nowarn LED[2]  57
+set_io -nowarn LED[1]  59
+set_io -nowarn LED[0]  60
+
+# ------------ User push-buttons ----------------------------------------------
+set_io -nowarn SW[0]  53
+set_io -nowarn SW[1]  51
+set_io -nowarn SW[2]  54
+set_io -nowarn SW[3]  52
+
+# ------------ 7 segments -----------------------------------------------------
+set_io  SEG1[0]  3   # A
+set_io  SEG1[1]  4   # B
+set_io  SEG1[2]  93  # C
+set_io  SEG1[3]  91  # D
+set_io  SEG1[4]  90  # E
+set_io  SEG1[5]  1   # F
+set_io  SEG1[6]  2   # G
+
+set_io  SEG2[0]  100 # A
+set_io  SEG2[1]  99  # B
+set_io  SEG2[2]  97  # C
+set_io  SEG2[3]  95  # D
+set_io  SEG2[4]  94  # E
+set_io  SEG2[5]  8   # F
+set_io  SEG2[6]  96  # G
+
+
+# -------------------------- SYSTEM CLOCK ------------------------------------
+set_io -nowarn CLK 15
+
+# -------------------------- UART --------------------------------------------
+set_io -nowarn RX  73
+set_io -nowarn TX  74
+
+# -------------------------- VGA ---------------------------------------------
+set_io -nowarn VGA_HS  26
+set_io -nowarn VGA_VS  27
+set_io -nowarn VGA_R0  36
+set_io -nowarn VGA_R1  37
+set_io -nowarn VGA_R2  40
+set_io -nowarn VGA_G0  29
+set_io -nowarn VGA_G1  30
+set_io -nowarn VGA_G2  33
+set_io -nowarn VGA_B0  28
+set_io -nowarn VGA_B1  41
+set_io -nowarn VGA_B2  42
+
+# ------------ PMOD connector ------------------------------------------------
+#
+#   Pmod standar numeration
+#
+#      --------
+#    >| 1   7 |
+#     | 2   8 |
+#     | 3   9 |
+#     | 4  10 |
+#     | 5  11 |
+#     | 6  12 |
+#      --------
+#
+#   FPGA pins:
+#
+#     ----------
+#   >| 65    78 |
+#    | 64    79 |
+#    | 63    80 |
+#    | 62    81 |
+#    | GND  GND |
+#    | 3v3  3v3 |
+#     ----------
+#
+set_io -nowarn PMOD1   65
+set_io -nowarn PMOD2   64
+set_io -nowarn PMOD3   63
+set_io -nowarn PMOD4   62
+set_io -nowarn PMOD7   78
+set_io -nowarn PMOD8   79
+set_io -nowarn PMOD9   80
+set_io -nowarn PMOD10  81
